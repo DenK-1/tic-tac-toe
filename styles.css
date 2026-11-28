@@ -1,0 +1,87 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    background-color: rgba(67, 109, 168, 0.61);
+    display: flex;
+    justify-content: center;
+}
+.board{
+    width: 242px;
+    height: 242px;
+    position: relative;
+}
+.btn{
+    width: 80px;
+    height: 80px;
+    font-weight: bold;
+    font-size: 20px;
+}
+.reset{
+    width: 80px;
+    height: 30px;
+}
+.winner{
+    font-size: 20px;
+    white-space: nowrap;
+    font-weight: 600;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+}
+.opacity{
+    position: absolute;
+    inset: 0;
+    background-color: white;
+    opacity: 70%;
+    z-index: 0;
+}
+.inputplayers{
+    display: flex;
+    flex-direction: column;
+}
+.inputplayers p{
+text-align: center;
+font-size: 20px;
+margin: 5px;
+
+}
+.inputplayers label{
+    margin-bottom: 5px;
+
+}
+.inputplayers input{
+    margin-bottom: 5px;
+}
+.divactive{
+    margin-top: 10px;
+}
+.mainpage{
+    
+    display: flex;
+    flex-direction: column;
+}
+.reset{
+    align-self: center
+}
+h1{
+    margin: 5px;
+}
+.board button[value="X"]{
+color: blue;
+}
+.board button[value="O"]{
+color: red;
+}
+.xlabel{
+    color: blue;
+}
+.olabel{
+    color: red;
+}
+.player{
+    font-size: 20px;
+    font-style: italic;
+}

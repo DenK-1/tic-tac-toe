@@ -8,8 +8,20 @@
 </head>
 
 <body>
- 
-    <script src="js.js"></script>
+    <div class="mainpage">
+        <h1> Game tic-tac-toe</h1>
+        <div class="inputplayers">
+                <p>Enter names</p>
+                <label for="Player1">Player 1 - <span class="xlabel">X</span></label>
+                <input id="Player1" type="text" class="inputplayer1" value="Player 1">
+                <label for="Player2">Player 2 - <span class="olabel">O</span></label>
+                <input id="Player2" type="text" class="inputplayer2" value="Player 2">
+        </div>
+        <button class="reset">Start/Reset</button>
+        
+        <div class="divactive"><span class="player"></span></div>
+        <div class="board"></div>
+    </div>
 </body>
-
+    <script src="js.js"></script>
 </html>
